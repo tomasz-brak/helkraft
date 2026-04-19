@@ -1,5 +1,7 @@
 package com.tomasz.helkraft;
 
+import static com.tomasz.helkraft.Helkraft.LOG;
+
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
@@ -12,8 +14,9 @@ public class CommonProxy {
     public void preInit(FMLPreInitializationEvent event) {
         Config.synchronizeConfiguration(event.getSuggestedConfigurationFile());
 
-        Helkraft.LOG.info(Config.greeting);
-        Helkraft.LOG.info("I am MyMod at version " + Tags.VERSION);
+        LOG.info(Config.greeting);
+        LOG.info("I am MyMod at version " + Tags.VERSION);
+        LOG.info("Debug mode is " + (LOG.isDebugEnabled() ? "ON" : "OFF"));
     }
 
     // load "Do your mod setup. Build whatever data structures you care about. Register recipes." (Remove if not needed)

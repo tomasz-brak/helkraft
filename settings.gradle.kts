@@ -16,6 +16,9 @@ pluginManagement {
     }
 }
 
+
+
 plugins {
-    id("com.gtnewhorizons.gtnhsettingsconvention") version("2.0.7")
+
+    id("com.gtnewhorizons.gtnhsettingsconvention") version("2.0.24")
 }
