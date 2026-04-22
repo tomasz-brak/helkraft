@@ -173,8 +173,12 @@ public class InfiniteCanvas extends ParentWidget<InfiniteCanvas> implements IVie
             lastMouseY = currentY;
             fenceCursor(currentX, currentY);
         }
+
         GL11.glPushMatrix();
-        Stencil.apply(0, 0, getArea().width, getArea().height, context);
+        GL11.glEnable(GL11.GL_SCISSOR_TEST);
+//        GL11.glScissor(0, 0, getArea().width, getArea().height);
+//        Stencil.apply(0, 0, getArea().width, getArea().height, context);
+        GL11.glDisable(GL11.GL_SCISSOR_TEST);
         GL11.glPopMatrix();
     }
 

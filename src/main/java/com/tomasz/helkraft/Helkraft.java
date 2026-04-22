@@ -13,7 +13,7 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
 @Mod(modid = Helkraft.MODID, version = Tags.VERSION, name = "helkraft", acceptedMinecraftVersions = "[1.7.10]")
 public class Helkraft {
 
-    public static final String MODID = "mymodid";
+    public static final String MODID = "helkraft";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
     @SidedProxy(clientSide = "com.tomasz.helkraft.ClientProxy", serverSide = "com.tomasz.helkraft.CommonProxy")
